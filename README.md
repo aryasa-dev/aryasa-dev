@@ -6,7 +6,7 @@
 
 <p align="center">
   Arya Saputra · Independent Web Developer<br/>
-  Websites and digital products for real business needs.
+  Digital Operations Systems · Clearer workflows. Better operations.
 </p>
 
 <p align="center">
@@ -15,19 +15,25 @@
   <a href="https://aryasa.vercel.app/contact">Discuss a project</a>
 </p>
 
+I help businesses simplify workflows, connect processes, and build practical digital systems around their real operational needs. My focus spans service businesses and B2B service providers.
+
 ## What I help build
 
 | Capability | Focus |
 | --- | --- |
-| Business websites | Clear, responsive websites that communicate a business and its services. |
-| Web apps & dashboards | Practical interfaces for everyday workflows and operations. |
-| CMS-powered websites | Flexible content management and maintainable multilingual experiences. |
+| Field & facility operations | Work orders, scheduling, inspections and service reporting. |
+| Sales & customer operations | Lead tracking, quotation, booking and follow-up. |
+| Client & service portals | Onboarding, service visibility, documents and approvals. |
+| Workflow automation & API integration | Connect existing tools and simplify recurring tasks. |
+| Internal tools & functional dashboards | Focused interfaces for operational visibility and action. |
+
+These are areas I explore and build toward based on workflow needs, not claims of completed client implementations. Business websites and CMS-powered experiences remain part of my toolkit.
 
 ## Selected work
 
 **FieldOps — Field Service Operations**
 
-An interactive frontend prototype for managing work orders, dispatch schedules, technician tasks and service reports. Uses fictional data and browser-local persistence; it does not include a production backend or authentication.
+An interactive frontend prototype exploring work orders, dispatch schedules, technician tasks, checklists and service reports. Built for discovery and demonstration with fictional data and browser-local persistence; no production backend, authentication, live integrations or measured client outcomes.
 
 [Explore the demo](https://fieldops-demo-zeta.vercel.app)
 
@@ -39,9 +45,10 @@ A bilingual portfolio built with Next.js, TypeScript, Tailwind CSS and Sanity CM
 
 ## How I work
 
-- Understand the business problem before choosing the technology.
-- Build responsive interfaces with clear structure and considered interactions.
-- Prioritize maintainability, accessibility and practical performance.
+- Process first. Technology second.
+- Understand the current workflow, tools and bottlenecks before proposing a solution.
+- Start with a focused improvement or modular tool when appropriate; expand only when the workflow justifies it.
+- Test realistic tasks and prioritize maintainability, accessibility and practical performance.
 
 ## Technologies
 
