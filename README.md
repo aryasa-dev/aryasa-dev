@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://aryasa.vercel.app">Portfolio</a> ·
-  <a href="https://aryasa.vercel.app/projects">Selected work</a> ·
-  <a href="https://aryasa.vercel.app/contact">Discuss a project</a>
+  <a href="https://www.byaryasa.my.id">Portfolio</a> ·
+  <a href="https://www.byaryasa.my.id/projects">Selected work</a> ·
+  <a href="https://www.byaryasa.my.id/contact">Discuss a project</a>
 </p>
 
 I help businesses simplify workflows, connect processes, and build practical digital systems around their real operational needs. My focus spans service businesses and B2B service providers.
@@ -41,7 +41,7 @@ An interactive frontend prototype exploring work orders, dispatch schedules, tec
 
 A bilingual portfolio built with Next.js, TypeScript, Tailwind CSS and Sanity CMS. Focused on accessible interfaces, editorial presentation and thoughtful motion.
 
-[View portfolio](https://aryasa.vercel.app)
+[View portfolio](https://www.byaryasa.my.id)
 
 ## How I work
 
@@ -60,7 +60,7 @@ A bilingual portfolio built with Next.js, TypeScript, Tailwind CSS and Sanity CM
 
 Open to freelance projects, collaborations and full-time opportunities.
 
-[Get in touch](https://aryasa.vercel.app/contact) · [Email](mailto:aryasadev21@gmail.com)
+[Get in touch](https://www.byaryasa.my.id/contact) · [Email](mailto:aryasadev21@gmail.com)
 
 ---
 
